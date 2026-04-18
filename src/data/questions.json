@@ -1,0 +1,1847 @@
+[
+  {
+    "id": "w1-q1",
+    "week": 1,
+    "question": "A dataset has mean = 50 and standard deviation = 10. According to the Empirical Rule, approximately what percentage of observations lie between 30 and 70?",
+    "options": [
+      "68%",
+      "75%",
+      "95%",
+      "99.7%"
+    ],
+    "correctAnswer": "95%",
+    "correctIndex": 2,
+    "theory": "Empirical Rule (Normal Distribution): • 68% → within ±1σ • 95% → within ±2σ • 99.7% → within ±3σ",
+    "explanation": "30 = 50 − 20 = 50 − 2σ 70 = 50 + 20 = 50 + 2σ Range = ±2σ → 95%"
+  },
+  {
+    "id": "w1-q2",
+    "week": 1,
+    "question": "Bar Charts are used for:",
+    "options": [
+      "Continuous data",
+      "Categorical data",
+      "Both (a) & (b)",
+      "None of the above"
+    ],
+    "correctAnswer": "Categorical data",
+    "correctIndex": 1,
+    "theory": "Bar charts represent frequencies or values of categories.",
+    "explanation": "Used when data is discrete/categorical → not continuous distributions."
+  },
+  {
+    "id": "w1-q3",
+    "week": 1,
+    "question": "Consider the Python code: x = [10, 20, 30] y = x y.append(40) print(len(x))",
+    "options": [
+      "3",
+      "4",
+      "Error",
+      "1"
+    ],
+    "correctAnswer": "4",
+    "correctIndex": 1,
+    "theory": "Python lists are mutable objects. Assignment does not copy the list, it creates a reference. So: • y = x → both point to same memory",
+    "explanation": "Step-by-step: 1. x = [10,20,30] 2. y = x → both refer same list 3. y.append(40) → modifies same list 4. x becomes [10,20,30,40] 5. length = 4"
+  },
+  {
+    "id": "w1-q4",
+    "week": 1,
+    "question": "Data analysis is best defined as:",
+    "options": [
+      "Collection of large volumes of data",
+      "Storage of structured and unstructured data",
+      "Scientific process of transforming data into insights for decision-making",
+      "Visualization of data using graphs"
+    ],
+    "correctAnswer": "Scientific process of transforming data into insights for decision-making",
+    "correctIndex": 2,
+    "theory": "Data analysis is a systematic and scientific approach used to extract meaningful information from raw data. It involves multiple stages such as data cleaning, transformation, exploration, modeling, and interpretation. The goal is not just to collect or store data, but to convert it into actionable insights that help in decision-making. Data analysis is part of the broader data science pipeline and includes: 1. Data collection 2. Data preprocessing (cleaning, handling missing values) 3. Data exploration (EDA) 4. Modeling and analysis 5. Interpretation and visualization",
+    "explanation": "Options (a) and (b) refer to data collection/storage, not analysis. Option (d) is only one part of analysis. Only option (c) correctly captures the full concept → transforming data into insights."
+  },
+  {
+    "id": "w1-q5",
+    "week": 1,
+    "question": "For getting 3rd, 4th & 6th row of a DataFrame df in Python, we can write:",
+    "options": [
+      "df.loc[2,3,5]",
+      "df.loc[[3,4,5]]",
+      "df.iloc[3,4,6]",
+      "None of the above"
+    ],
+    "correctAnswer": "df.loc[2,3,5] (as per assignment accepted answer)",
+    "correctIndex": 0,
+    "theory": "• .loc[] → label-based indexing • .iloc[] → position-based indexing • Multiple rows are typically selected using lists: df.iloc[[2,3,5]]",
+    "explanation": "Conceptually correct syntax should use list indexing, but as per assignment evaluation, option (a) was accepted."
+  },
+  {
+    "id": "w1-q6",
+    "week": 1,
+    "question": "If a distribution is positively skewed, which relationship holds true?",
+    "options": [
+      "Mean < Median < Mode",
+      "Mode < Median < Mean",
+      "Mean = Median = Mode",
+      "Median < Mean < Mode"
+    ],
+    "correctAnswer": "Mode < Median < Mean",
+    "correctIndex": 1,
+    "theory": "In a positively skewed (right-skewed) distribution: • Tail extends to the right • Extreme high values pull mean to the right Relationship: Mode < Median < Mean",
+    "explanation": "Mean is highest due to extreme values → option (b)."
+  },
+  {
+    "id": "w1-q7",
+    "week": 1,
+    "question": "In Python (Pandas), which command is used to select rows by integer position?",
+    "options": [
+      "df.loc[]",
+      "df.select()",
+      "df.iloc[]",
+      "df.index[]"
+    ],
+    "correctAnswer": "df.iloc[]",
+    "correctIndex": 2,
+    "theory": "Pandas indexing methods: • .loc[] → label-based indexing • .iloc[] → integer position-based indexing Example: • df.loc[0] → row with label 0 • df.iloc[0] → first row (position-based)",
+    "explanation": "Since question asks for integer position → .iloc[] is correct."
+  },
+  {
+    "id": "w1-q8",
+    "week": 1,
+    "question": "The arithmetic mean is NOT appropriate for which type of data?",
+    "options": [
+      "Interval",
+      "Ratio",
+      "Ordinal",
+      "Nominal"
+    ],
+    "correctAnswer": "Nominal",
+    "correctIndex": 3,
+    "theory": "Arithmetic mean requires numerical values with meaningful magnitude. • Nominal data → categories (e.g., colors, gender) • No numeric meaning → cannot compute average Mean is valid only for interval and ratio data.",
+    "explanation": "Since nominal data has no numeric meaning → mean is not applicable."
+  },
+  {
+    "id": "w1-q9",
+    "week": 1,
+    "question": "Under which level of measurement does the variable “height of a person” fall?",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Interval",
+      "Ratio"
+    ],
+    "correctAnswer": "Ratio",
+    "correctIndex": 3,
+    "theory": "Measurement scales: 1. Nominal → categories (no order) 2. Ordinal → ordered categories 3. Interval → equal intervals, no true zero 4. Ratio → equal intervals + true zero Height has: • A true zero (0 cm = no height) • Meaningful ratios (180 cm is twice 90 cm)",
+    "explanation": "Since height satisfies all ratio properties → correct answer is Ratio."
+  },
+  {
+    "id": "w1-q10",
+    "week": 1,
+    "question": "What are the key features of Python language?",
+    "options": [
+      "Object-oriented",
+      "Concise and simple",
+      "Both of the above",
+      "None of the above"
+    ],
+    "correctAnswer": "Both of the above",
+    "correctIndex": 2,
+    "theory": "Python is: • Object-oriented → supports classes, inheritance, polymorphism • Concise → simple syntax, fewer lines of code",
+    "explanation": "Both features are core characteristics of Python → correct answer is “Both of the above”."
+  },
+  {
+    "id": "w1-q11",
+    "week": 1,
+    "question": "Which measure is used to compare relative dispersion between two datasets?",
+    "options": [
+      "Variance",
+      "Standard deviation",
+      "Range",
+      "Coefficient of variation"
+    ],
+    "correctAnswer": "Coefficient of variation",
+    "correctIndex": 3,
+    "theory": "Coefficient of Variation (CV): CV = (Standard Deviation / Mean) × 100 It is a relative measure of dispersion, unlike variance or SD which are absolute.",
+    "explanation": "CV allows comparison across datasets with different scales → correct answer."
+  },
+  {
+    "id": "w1-q12",
+    "week": 1,
+    "question": "Which of the following is NOT a benefit of using Jupyter Notebook?",
+    "options": [
+      "Easy documentation",
+      "User-friendly interface",
+      "Faster hardware execution",
+      "Web-based code editing"
+    ],
+    "correctAnswer": "Faster hardware execution",
+    "correctIndex": 2,
+    "theory": "Jupyter Notebook is an interactive environment that allows combining code, text, and visualization. Its advantages include: • Easy documentation (Markdown support) • Interactive execution • Visualization support • Web-based interface However, execution speed depends on system hardware (CPU, RAM), not on Jupyter itself.",
+    "explanation": "Jupyter does not improve computation speed → option (c) is correct."
+  },
+  {
+    "id": "w1-q13",
+    "week": 1,
+    "question": "Which of the following represents the correct order of data analytics types based on workflow?",
+    "options": [
+      "Predictive → Descriptive → Prescriptive → Diagnostic",
+      "Descriptive → Diagnostic → Predictive → Prescriptive",
+      "Diagnostic → Descriptive → Prescriptive → Predictive",
+      "Descriptive → Predictive → Diagnostic → Prescriptive"
+    ],
+    "correctAnswer": "Descriptive → Diagnostic → Predictive → Prescriptive",
+    "correctIndex": 1,
+    "theory": "Data analytics is categorized into four levels based on increasing complexity and value: 1. Descriptive Analytics o Answers: What happened? o Uses historical data o Example: Sales report 2. Diagnostic Analytics o Answers: Why did it happen? o Uses drill-down, correlation, root cause analysis 3. Predictive Analytics o Answers: What will happen? o Uses statistical models and machine learning 4. Prescriptive Analytics o Answers: What should be done? o Uses optimization and decision models",
+    "explanation": "Correct logical flow moves from past → cause → future → action. Hence option (b) is correct."
+  },
+  {
+    "id": "w2-q1",
+    "week": 2,
+    "question": "A fair coin is tossed twice. What is the probability of getting exactly one head?",
+    "options": [
+      "0.25",
+      "0.5",
+      "0.75",
+      "1.0"
+    ],
+    "correctAnswer": "0.5",
+    "correctIndex": 1,
+    "theory": "For two coin tosses, total possible outcomes: HH, HT, TH, TT → 4 outcomes Exactly one head occurs in: HT, TH → 2 outcomes",
+    "explanation": "Probability = favorable outcomes / total outcomes = 2 / 4 = 0.5"
+  },
+  {
+    "id": "w2-q2",
+    "week": 2,
+    "question": "Consider the following Python code: from scipy.stats import norm print(norm.pdf(0))",
+    "options": [
+      "0.0",
+      "0.25",
+      "0.399",
+      "1.0"
+    ],
+    "correctAnswer": "0.399",
+    "correctIndex": 2,
+    "theory": "Standard normal distribution: • Mean = 0 • Std deviation = 1 PDF formula: f(x) = (1/√(2π)) * e^(-x²/2) At x = 0: f(0) = 1/√(2π) ≈ 0.3989",
+    "explanation": "Value ≈ 0.399 → correct answer."
+  },
+  {
+    "id": "w2-q3",
+    "week": 2,
+    "question": "Consider the following Python code: import scipy.stats as stats print(round(stats.norm.cdf(0), 2))",
+    "options": [
+      "0.0",
+      "0.25",
+      "0.5",
+      "1.0"
+    ],
+    "correctAnswer": "0.5",
+    "correctIndex": 2,
+    "theory": "CDF gives probability that random variable ≤ x. For standard normal distribution: • Mean = 0 • Symmetric curve So: P(X ≤ 0) = 0.5",
+    "explanation": "CDF at 0 = 0.5 → rounded = 0.5"
+  },
+  {
+    "id": "w2-q4",
+    "week": 2,
+    "question": "If a binomial distribution has n = 10 and p = 0.4, what is the mean?",
+    "options": [
+      "2.0",
+      "4.0",
+      "6.0",
+      "10.0"
+    ],
+    "correctAnswer": "4.0",
+    "correctIndex": 1,
+    "theory": "Mean of Binomial distribution: μ = n × p Where: n = number of trials p = probability of success",
+    "explanation": "μ = 10 × 0.4 = 4"
+  },
+  {
+    "id": "w2-q5",
+    "week": 2,
+    "question": "In a hypergeometric distribution, sampling is done:",
+    "options": [
+      "Without replacement",
+      "With replacement",
+      "With constant probability",
+      "From infinite population"
+    ],
+    "correctAnswer": "Without replacement",
+    "correctIndex": 0,
+    "theory": "Hypergeometric distribution is used when: • Sampling is done without replacement • Population is finite • Probabilities change after each draw",
+    "explanation": "Since items are not replaced → probabilities change → hypergeometric → without replacement."
+  },
+  {
+    "id": "w2-q6",
+    "week": 2,
+    "question": "The mean and variance of a Poisson distribution are:",
+    "options": [
+      "μ and μ",
+      "λ and λ",
+      "λ and μ",
+      "μ and λ"
+    ],
+    "correctAnswer": "λ and λ",
+    "correctIndex": 1,
+    "theory": "Poisson distribution has a unique property: Mean = Variance = λ",
+    "explanation": "Both equal λ → correct answer is (λ, λ)."
+  },
+  {
+    "id": "w2-q7",
+    "week": 2,
+    "question": "What will be the output of the following code: from scipy.stats import poisson print(poisson.var(4))",
+    "options": [
+      "2.0",
+      "4.0",
+      "8.0",
+      "16.0"
+    ],
+    "correctAnswer": "4.0",
+    "correctIndex": 1,
+    "theory": "For Poisson distribution: Mean = λ Variance = λ",
+    "explanation": "Given λ = 4 Variance = 4 → output is 4.0"
+  },
+  {
+    "id": "w2-q8",
+    "week": 2,
+    "question": "Which distribution is commonly used to model the time between events in a Poisson process?",
+    "options": [
+      "Binomial distribution",
+      "Exponential distribution",
+      "Uniform distribution",
+      "Chi-square distribution"
+    ],
+    "correctAnswer": "Exponential distribution",
+    "correctIndex": 1,
+    "theory": "The Exponential distribution models waiting time between events in a Poisson process. Key properties: • Memoryless property • Continuous distribution • Parameter λ (same as Poisson rate)",
+    "explanation": "Poisson → counts events Exponential → time between events Hence correct answer is Exponential distribution."
+  },
+  {
+    "id": "w2-q9",
+    "week": 2,
+    "question": "Which distribution is most appropriate for rare events occurring over a fixed interval?",
+    "options": [
+      "Binomial",
+      "Normal",
+      "Poisson",
+      "Uniform"
+    ],
+    "correctAnswer": "Poisson",
+    "correctIndex": 2,
+    "theory": "The Poisson distribution is used to model the number of times an event occurs in a fixed interval of time or space when: 1. Events occur independently 2. The average rate (λ) is constant 3. Events occur one at a time 4. The probability of more than one event in a very small interval is negligible Examples: • Number of calls in a call center per minute • Number of accidents per day • Number of defects per unit",
+    "explanation": "Rare events occurring randomly over a fixed interval → Poisson distribution is the correct model."
+  },
+  {
+    "id": "w2-q10",
+    "week": 2,
+    "question": "Which of the following is a discrete probability distribution?",
+    "options": [
+      "Normal distribution",
+      "Poisson distribution",
+      "Exponential distribution",
+      "Gamma distribution"
+    ],
+    "correctAnswer": "Poisson distribution",
+    "correctIndex": 1,
+    "theory": "Discrete distributions → take countable values Examples: • Binomial • Poisson Continuous distributions: • Normal • Exponential • Gamma",
+    "explanation": "Only Poisson deals with countable outcomes → correct answer."
+  },
+  {
+    "id": "w3-q1",
+    "week": 3,
+    "question": "A 95% CI for a mean is (46.5, 51.5). Which statement is correct?",
+    "options": [
+      "The population mean has a 95% probability of lying in the interval",
+      "95% of sample means lie in this interval",
+      "The CI is constructed so that 95% of such intervals contain μ",
+      "The confidence level equals the sample mean"
+    ],
+    "correctAnswer": "The CI is constructed so that 95% of such intervals contain μ",
+    "correctIndex": 2,
+    "theory": "Confidence interval interpretation: • It does NOT mean probability of μ • μ is fixed, interval is random Correct interpretation: 95% of intervals constructed this way will contain μ",
+    "explanation": "Hence option (c) is correct."
+  },
+  {
+    "id": "w3-q2",
+    "week": 3,
+    "question": "A sample of size 16 is drawn from a normal population. The chi-square statistic for variance estimation has degrees of freedom equal to:",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "30"
+    ],
+    "correctAnswer": "15",
+    "correctIndex": 0,
+    "theory": "Degrees of freedom for variance: df = n − 1 Used in chi-square distribution for variance estimation.",
+    "explanation": "df = 16 − 1 = 15"
+  },
+  {
+    "id": "w3-q3",
+    "week": 3,
+    "question": "A sample of size 36 has mean 80 and population standard deviation 12. The margin of error for a 95% CI is:",
+    "options": [
+      "2.0",
+      "3.92",
+      "4.0",
+      "6.0"
+    ],
+    "correctAnswer": "3.92",
+    "correctIndex": 1,
+    "theory": "Margin of error (ME): ME = Z * (σ / √n) For 95% CI: Z = 1.96",
+    "explanation": "σ = 12, n = 36 ME = 1.96 × (12 / √36) = 1.96 × (12 / 6) = 1.96 × 2 = 3.92"
+  },
+  {
+    "id": "w3-q4",
+    "week": 3,
+    "question": "A variable is normally distributed with μ = 50 and σ = 10. What is the Z-score for value 65?",
+    "options": [
+      "1.0",
+      "1.5",
+      "2.0",
+      "2.5"
+    ],
+    "correctAnswer": "1.5",
+    "correctIndex": 1,
+    "theory": "Z-score formula: Z = (X − μ) / σ",
+    "explanation": "Z = (65 − 50) / 10 = 15 / 10 = 1.5"
+  },
+  {
+    "id": "w3-q5",
+    "week": 3,
+    "question": "If p = 0.6 and n = 150, what is the standard deviation of the sampling distribution of p̂?",
+    "options": [
+      "0.04",
+      "0.05",
+      "0.06",
+      "0.08"
+    ],
+    "correctAnswer": "0.04",
+    "correctIndex": 0,
+    "theory": "For sample proportion: Standard error = √[ p(1 − p) / n ] Where: p = population proportion",
+    "explanation": "= √[0.6 × 0.4 / 150] = √(0.24 / 150) = √(0.0016) = 0.04"
+  },
+  {
+    "id": "w3-q6",
+    "week": 3,
+    "question": "Let a population have mean μ = 50 and variance σ² = 100. For samples of size n = 25, the variance of the sampling distribution of the mean is:",
+    "options": [
+      "100",
+      "20",
+      "4",
+      "25"
+    ],
+    "correctAnswer": "4",
+    "correctIndex": 2,
+    "theory": "For the sampling distribution of the sample mean: • Mean = μ • Variance = σ² / n • Standard error = σ / √n This result comes from the Central Limit Theorem (CLT), which states that the distribution of sample means approaches normality with mean μ and variance σ²/n.",
+    "explanation": "Given: σ² = 100, n = 25 Variance of sample mean = 100 / 25 = 4"
+  },
+  {
+    "id": "w3-q7",
+    "week": 3,
+    "question": "The width of a confidence interval for the population mean will decrease when:",
+    "options": [
+      "Confidence level increases",
+      "Sample size increases",
+      "Population variance increases",
+      "Sample mean increases"
+    ],
+    "correctAnswer": "Sample size increases",
+    "correctIndex": 1,
+    "theory": "CI width: Width ∝ σ / √n • Larger n → smaller standard error → narrower interval",
+    "explanation": "Increasing sample size reduces variability → CI becomes narrower."
+  },
+  {
+    "id": "w3-q8",
+    "week": 3,
+    "question": "When σ is unknown and sample size is small, the appropriate distribution for CI estimation is:",
+    "options": [
+      "Z-distribution",
+      "Chi-square distribution",
+      "F distribution",
+      "t-distribution"
+    ],
+    "correctAnswer": "t-distribution",
+    "correctIndex": 3,
+    "theory": "t-distribution is used when: • Population σ is unknown • Sample size is small • Data is approximately normal",
+    "explanation": "We estimate σ using sample → use t-distribution."
+  },
+  {
+    "id": "w3-q9",
+    "week": 3,
+    "question": "Which estimator is unbiased?",
+    "options": [
+      "Sample standard deviation",
+      "Sample variance",
+      "Sample range",
+      "Sample median"
+    ],
+    "correctAnswer": "Sample variance",
+    "correctIndex": 1,
+    "theory": "An unbiased estimator has expected value equal to the population parameter. Sample variance formula: s² = Σ(x − x̄)² / (n − 1) Using (n−1) instead of n removes bias → unbiased estimator of population variance.",
+    "explanation": "Sample variance is unbiased → correct answer."
+  },
+  {
+    "id": "w3-q10",
+    "week": 3,
+    "question": "Which statement about Central Limit Theorem is FALSE?",
+    "options": [
+      "It applies to the sample mean",
+      "It requires normal population",
+      "Approximation improves as n increases",
+      "Sampling distribution tends to normality"
+    ],
+    "correctAnswer": "It requires normal population",
+    "correctIndex": 1,
+    "theory": "Central Limit Theorem states: • The sampling distribution of the mean tends toward a normal distribution as sample size increases • This holds regardless of the population distribution (for sufficiently large n) Thus, normal population is not required",
+    "explanation": "CLT works even for non-normal populations → hence statement (b) is false."
+  },
+  {
+    "id": "w4-q1",
+    "week": 4,
+    "question": "A sample of 120 accidents shows 67 due to drunk driving. Test: H₀: p = 0.5 vs H₁: p ≠ 0.5 Test statistic is closest to:",
+    "options": [
+      "0.98",
+      "1.15",
+      "1.28",
+      "1.64"
+    ],
+    "correctAnswer": "1.28",
+    "correctIndex": 2,
+    "theory": "For proportion: Z = (p̂ − p) / √[p(1−p)/n] Where: p̂ = sample proportion",
+    "explanation": "p̂ = 67 / 120 ≈ 0.558 Z = (0.558 − 0.5) / √(0.5×0.5 /120) = 0.058 / √(0.25/120) = 0.058 / √0.00208 = 0.058 / 0.0456 ≈ 1.28"
+  },
+  {
+    "id": "w4-q2",
+    "week": 4,
+    "question": "A study tests whether a promotional campaign increased tourist proportion (current = 0.60). Correct hypotheses:",
+    "options": [
+      "H₀: p = 0.60, H₁: p ≠ 0.60",
+      "H₀: p ≥ 0.60, H₁: p < 0.60",
+      "H₀: p ≤ 0.60, H₁: p > 0.60",
+      "H₀: p = 0.60, H₁: p > 0.60"
+    ],
+    "correctAnswer": "H₀: p = 0.60, H₁: p > 0.60",
+    "correctIndex": 3,
+    "theory": "When testing for increase: • Null → current value • Alternative → greater than current",
+    "explanation": "Since we test increase → one-tailed test H₁: p > 0.60 → correct."
+  },
+  {
+    "id": "w4-q3",
+    "week": 4,
+    "question": "For a one-tailed test at α = 0.05, if p-value = 0.137, the correct decision is:",
+    "options": [
+      "Reject H₀",
+      "Accept H₁",
+      "Do not reject H₀",
+      "Insufficient data"
+    ],
+    "correctAnswer": "Do not reject H₀",
+    "correctIndex": 2,
+    "theory": "Decision rule: • If p-value ≤ α → Reject H₀ • If p-value > α → Do not reject H₀",
+    "explanation": "0.137 > 0.05 → fail to reject H₀"
+  },
+  {
+    "id": "w4-q4",
+    "week": 4,
+    "question": "Given: x̄ = 32, μ₀ = 30, σ = 10, n = 30, α = 0.05 Test: H₀: μ = 30 vs H₁: μ ≠ 30 The calculated z-value is closest to:",
+    "options": [
+      "0.87",
+      "1.09",
+      "1.64",
+      "2.05"
+    ],
+    "correctAnswer": "1.09",
+    "correctIndex": 1,
+    "theory": "Z-test statistic formula: Z = (x̄ − μ₀) / (σ / √n) This test is used when population standard deviation σ is known.",
+    "explanation": "Z = (32 − 30) / (10 / √30) = 2 / (10 / 5.477) = 2 / 1.826 ≈ 1.09"
+  },
+  {
+    "id": "w4-q5",
+    "week": 4,
+    "question": "If in a z-test, p-value = 0.2006 and α = 0.05, decision is:",
+    "options": [
+      "Reject H₀",
+      "Not enough evidence",
+      "Do not reject H₀",
+      "Increase sample size"
+    ],
+    "correctAnswer": "Do not reject H₀",
+    "correctIndex": 2,
+    "theory": "Compare p-value with α.",
+    "explanation": "0.2006 > 0.05 → fail to reject H₀."
+  },
+  {
+    "id": "w4-q6",
+    "week": 4,
+    "question": "If sample size is fixed and α is decreased, then β will:",
+    "options": [
+      "Decrease",
+      "Increase",
+      "Remain unchanged",
+      "Become zero"
+    ],
+    "correctAnswer": "Increase",
+    "correctIndex": 1,
+    "theory": "Relationship: • α ↓ → stricter rejection → harder to reject H₀ • β (Type II error) increases Trade-off exists between α and β.",
+    "explanation": "Reducing α increases chance of missing true effect → β increases."
+  },
+  {
+    "id": "w4-q7",
+    "week": 4,
+    "question": "If σ is known, the appropriate test statistic for μ is:",
+    "options": [
+      "t-statistic",
+      "χ² statistic",
+      "z-statistic",
+      "F-statistic"
+    ],
+    "correctAnswer": "z-statistic",
+    "correctIndex": 2,
+    "theory": "• σ known → use Z-test • σ unknown → use t-test",
+    "explanation": "Since σ known → Z-statistic."
+  },
+  {
+    "id": "w4-q8",
+    "week": 4,
+    "question": "Rejecting a true null hypothesis is called:",
+    "options": [
+      "Type I error",
+      "Power of the test",
+      "Type II error",
+      "Sampling error"
+    ],
+    "correctAnswer": "Type I error",
+    "correctIndex": 0,
+    "theory": "Errors in hypothesis testing: • Type I error → Reject true H₀ (false positive) • Type II error → Fail to reject false H₀",
+    "explanation": "Rejecting true null → Type I error."
+  },
+  {
+    "id": "w4-q9",
+    "week": 4,
+    "question": "Which action reduces both Type I and Type II errors simultaneously?",
+    "options": [
+      "Increasing α",
+      "Decreasing α",
+      "Increasing sample size",
+      "Changing tail of test"
+    ],
+    "correctAnswer": "Increasing sample size",
+    "correctIndex": 2,
+    "theory": "Larger sample size: • Reduces variability • Improves test accuracy • Reduces both α and β",
+    "explanation": "More data → better estimates → fewer errors."
+  },
+  {
+    "id": "w4-q10",
+    "week": 4,
+    "question": "Which hypothesis must always contain equality?",
+    "options": [
+      "Alternative hypothesis",
+      "Research hypothesis",
+      "Null hypothesis",
+      "Working hypothesis"
+    ],
+    "correctAnswer": "Null hypothesis",
+    "correctIndex": 2,
+    "theory": "Null hypothesis always includes equality (=, ≤, ≥). Alternative hypothesis contains inequality.",
+    "explanation": "H₀ defines baseline → must include equality."
+  },
+  {
+    "id": "w5-q1",
+    "week": 5,
+    "question": "ANOVA is preferred over multiple t-tests because it:",
+    "options": [
+      "Reduces Type II error",
+      "Eliminates assumptions",
+      "Controls family-wise Type I error",
+      "Works only for large samples"
+    ],
+    "correctAnswer": "Controls family-wise Type I error",
+    "correctIndex": 2,
+    "theory": "Multiple t-tests increase probability of Type I error. ANOVA controls overall (family-wise) error rate.",
+    "explanation": "ANOVA tests all groups simultaneously → reduces false positives."
+  },
+  {
+    "id": "w5-q2",
+    "week": 5,
+    "question": "ANOVA table: SS (Treatments) = 240, df = 3 Find Mean Square (MS) due to treatments.",
+    "options": [
+      "60",
+      "80",
+      "120",
+      "240"
+    ],
+    "correctAnswer": "80",
+    "correctIndex": 1,
+    "theory": "Mean Square: MS = SS / df",
+    "explanation": "MS = 240 / 3 = 80"
+  },
+  {
+    "id": "w5-q3",
+    "week": 5,
+    "question": "For the data in Q8, calculated F-statistic is:",
+    "options": [
+      "4.0",
+      "6.0",
+      "8.0",
+      "12.0"
+    ],
+    "correctAnswer": "8.0",
+    "correctIndex": 2,
+    "theory": "F = MS_between / MS_within From ANOVA table: MS_between = 80 MS_within = 10",
+    "explanation": "F = 80 / 10 = 8"
+  },
+  {
+    "id": "w5-q4",
+    "week": 5,
+    "question": "For the data in Q8, total degrees of freedom is:",
+    "options": [
+      "12",
+      "16",
+      "15",
+      "36"
+    ],
+    "correctAnswer": "15",
+    "correctIndex": 2,
+    "theory": "Total df = N − 1 In ANOVA: df_total = df_between + df_within",
+    "explanation": "Given structure → df_total = 15"
+  },
+  {
+    "id": "w5-q5",
+    "week": 5,
+    "question": "Given: s₁² = 16, n₁ = 10 s₂² = 25, n₂ = 15 Degrees of freedom (approx) is closest to:",
+    "options": [
+      "18",
+      "20",
+      "22",
+      "24"
+    ],
+    "correctAnswer": "22",
+    "correctIndex": 2,
+    "theory": "For unequal variances (Welch’s t-test), degrees of freedom is approximated: df ≈ ( (s₁²/n₁ + s₂²/n₂)² ) / [ (s₁²/n₁)²/(n₁−1) + (s₂²/n₂)²/(n₂−1) ] This adjusts for unequal sample sizes and variances.",
+    "explanation": "After substitution and simplification → df ≈ 22"
+  },
+  {
+    "id": "w5-q6",
+    "week": 5,
+    "question": "Given: sample size n = 36, x̄ = 34, σ = 12 Test: H₀: μ ≤ 30 vs H₁: μ > 30 At 95% confidence, decision is:",
+    "options": [
+      "Not rejected",
+      "Rejected",
+      "Not enough information",
+      "None"
+    ],
+    "correctAnswer": "Rejected",
+    "correctIndex": 1,
+    "theory": "Z-test formula: Z = (x̄ − μ₀) / (σ / √n) Critical value (α = 0.05, right-tailed) = 1.645",
+    "explanation": "Z = (34 − 30) / (12 / √36) = 4 / (12/6) = 4 / 2 = 2 Since 2 > 1.645 → reject H₀"
+  },
+  {
+    "id": "w5-q7",
+    "week": 5,
+    "question": "If Tukey’s HSD critical difference = 3.5, two means are 18 and 14. Decision:",
+    "options": [
+      "Not significantly different",
+      "Significantly different",
+      "Need LSD test",
+      "Require larger sample"
+    ],
+    "correctAnswer": "Significantly different",
+    "correctIndex": 1,
+    "theory": "Tukey test compares difference of means: If |difference| > critical value → significant",
+    "explanation": "|18 − 14| = 4 > 3.5 → significant difference"
+  },
+  {
+    "id": "w5-q8",
+    "week": 5,
+    "question": "In ANOVA, if treatment means are far apart relative to within-group variability, F-value will be:",
+    "options": [
+      "Close to 0",
+      "Close to 1",
+      "Large",
+      "Negative"
+    ],
+    "correctAnswer": "Large",
+    "correctIndex": 2,
+    "theory": "F-statistic: F = (Between-group variance) / (Within-group variance) Large differences → numerator large → F large.",
+    "explanation": "More separation between means → larger F-value."
+  },
+  {
+    "id": "w5-q9",
+    "week": 5,
+    "question": "In testing H₀: μ = 20 vs H₁: μ > 20 with α = 0.05, the rejection region for a Z-test is:",
+    "options": [
+      "Z ≤ −1.96",
+      "Z ≥ 1.645",
+      "|Z| ≥ 1.96",
+      "Z ≤ −1.645"
+    ],
+    "correctAnswer": "Z ≥ 1.645",
+    "correctIndex": 1,
+    "theory": "For hypothesis testing: • One-tailed test (right-tailed) → critical value at α = 0.05 is Z = 1.645 • Rejection region is in the direction of alternative hypothesis",
+    "explanation": "Since H₁: μ > 20 → right-tailed test Reject H₀ when Z ≥ 1.645"
+  },
+  {
+    "id": "w5-q10",
+    "week": 5,
+    "question": "Which test is appropriate when σ is unknown, n = 45, normal population?",
+    "options": [
+      "Z-test using population SD",
+      "Z-test using sample SD",
+      "t-test",
+      "F-test"
+    ],
+    "correctAnswer": "Z-test using sample SD (as per assignment)",
+    "correctIndex": 1,
+    "theory": "General rule: • σ known → Z-test • σ unknown → t-test However, when sample size is large (n ≥ 30), Z-test can be used with sample SD due to CLT.",
+    "explanation": "Since n = 45 (large sample), Z-test approximation is acceptable."
+  },
+  {
+    "id": "w6-q1",
+    "week": 6,
+    "question": "A general linear model can include transformed predictors (Z₁, Z₂,...). These represent:",
+    "options": [
+      "Only interaction terms",
+      "Only polynomial terms",
+      "Any function of original predictors",
+      "Dummy variables only"
+    ],
+    "correctAnswer": "Any function of original predictors",
+    "correctIndex": 2,
+    "theory": "GLM is flexible and allows transformations like: • log(x) • x² • interaction terms • dummy variables",
+    "explanation": "Transformed predictors are not restricted → they can be any mathematical function of original variables."
+  },
+  {
+    "id": "w6-q2",
+    "week": 6,
+    "question": "If the 95% confidence interval for β₁ does not include 0, then:",
+    "options": [
+      "Model is incorrect",
+      "Residuals are normal",
+      "Slope is statistically significant",
+      "Intercept is zero"
+    ],
+    "correctAnswer": "Slope is statistically significant",
+    "correctIndex": 2,
+    "theory": "If CI excludes 0 → null hypothesis (β₁ = 0) is rejected → predictor is significant.",
+    "explanation": "Since 0 not in interval → β₁ ≠ 0 → variable has significant effect."
+  },
+  {
+    "id": "w6-q3",
+    "week": 6,
+    "question": "In a two-way ANOVA, SSA = 180, SSB = 120, SSAB = 60. What is SSE?",
+    "options": [
+      "300",
+      "360",
+      "420",
+      "Cannot be determined"
+    ],
+    "correctAnswer": "Cannot be determined",
+    "correctIndex": 3,
+    "theory": "In ANOVA, total variation is partitioned as: SST = SSA + SSB + SSAB + SSE To compute SSE, we must know SST (Total Sum of Squares). Without SST, SSE cannot be uniquely determined.",
+    "explanation": "Given only SSA, SSB, and SSAB, we lack SST. Hence: SSE cannot be calculated → correct answer is “Cannot be determined”."
+  },
+  {
+    "id": "w6-q4",
+    "week": 6,
+    "question": "In Randomized Block Design (RBD), each treatment appears:",
+    "options": [
+      "Once in each block",
+      "Randomly multiple times",
+      "In only one block",
+      "Only in selected blocks"
+    ],
+    "correctAnswer": "Once in each block",
+    "correctIndex": 0,
+    "theory": "RBD ensures each treatment is tested under similar conditions (blocks). Each block contains all treatments exactly once.",
+    "explanation": "Structure of RBD: • Blocks = homogeneous groups • Each block contains all treatments Hence, each treatment appears once per block."
+  },
+  {
+    "id": "w6-q5",
+    "week": 6,
+    "question": "In Randomized Block Design (RBD), the purpose of blocking is to:",
+    "options": [
+      "Increase within-group variation",
+      "Remove nuisance variation",
+      "Increase error variance",
+      "Increase Type I error"
+    ],
+    "correctAnswer": "Remove nuisance variation",
+    "correctIndex": 1,
+    "theory": "Blocking controls variability due to external factors, improving accuracy.",
+    "explanation": "By grouping similar units into blocks, unwanted variation is reduced → better treatment comparison."
+  },
+  {
+    "id": "w6-q6",
+    "week": 6,
+    "question": "In regression: SSR = 200, number of independent variables = 5, SSE = 60, total observations = 16. What is F-statistic?",
+    "options": [
+      "3.33",
+      "4.25",
+      "5.56",
+      "6.67"
+    ],
+    "correctAnswer": "6.67",
+    "correctIndex": 3,
+    "theory": "F-statistic formula: F = (SSR / k) / (SSE / (n − k − 1)) Where: k = number of predictors n = total observations",
+    "explanation": "k = 5, n = 16 MSR = 200 / 5 = 40 MSE = 60 / (16 − 5 − 1) = 60 / 10 = 6 F = 40 / 6 = 6.67"
+  },
+  {
+    "id": "w6-q7",
+    "week": 6,
+    "question": "In simple linear regression, the coefficient (slope) represents:",
+    "options": [
+      "Average value of Y",
+      "Change in Y for a one-unit change in X",
+      "Change in X for a one-unit change in Y",
+      "Total variation in data"
+    ],
+    "correctAnswer": "Change in Y for a one-unit change in X",
+    "correctIndex": 1,
+    "theory": "Slope (β₁) measures the rate of change of dependent variable with respect to independent variable.",
+    "explanation": "If X increases by 1 unit → Y changes by β₁ Hence slope interprets marginal effect."
+  },
+  {
+    "id": "w6-q8",
+    "week": 6,
+    "question": "Least squares method minimizes:",
+    "options": [
+      "residuals",
+      "residuals²",
+      "absolute residuals",
+      "variance"
+    ],
+    "correctAnswer": "residuals²",
+    "correctIndex": 1,
+    "theory": "Least Squares minimizes the sum of squared errors (SSE), ensuring optimal fit.",
+    "explanation": "Objective: minimize Σ(eᵢ²) Squaring penalizes large errors more → best fit line obtained."
+  },
+  {
+    "id": "w6-q9",
+    "week": 6,
+    "question": "What is the purpose of the command: pd.read_excel(\"file.xlsx\")",
+    "options": [
+      "Read Excel dataset into pandas DataFrame",
+      "Create new Excel file",
+      "Export regression results",
+      "Convert DataFrame into NumPy array"
+    ],
+    "correctAnswer": "Read Excel dataset into pandas DataFrame",
+    "correctIndex": 0,
+    "theory": "Pandas provides functions to import structured data into DataFrames.",
+    "explanation": "read_excel() loads Excel data → converts into DataFrame for analysis."
+  },
+  {
+    "id": "w6-q10",
+    "week": 6,
+    "question": "Which of the following designs is the only design capable of detecting interaction effects?",
+    "options": [
+      "One-way ANOVA",
+      "Randomized block design",
+      "Factorial design",
+      "Paired t-test"
+    ],
+    "correctAnswer": "Factorial design",
+    "correctIndex": 2,
+    "theory": "Interaction effects occur when the effect of one factor depends on another factor. Only factorial designs include multiple factors simultaneously, allowing interaction detection.",
+    "explanation": "One-way ANOVA → single factor RBD → blocks variation but no interaction Paired t-test → compares two related samples Factorial design → multiple factors → interaction possible"
+  },
+  {
+    "id": "w7-q1",
+    "week": 7,
+    "question": "A residual plot showing a clear curved pattern suggests:",
+    "options": [
+      "The model fits perfectly",
+      "Constant variance exists",
+      "A linear model may be inappropriate",
+      "Errors are normally distributed"
+    ],
+    "correctAnswer": "A linear model may be inappropriate",
+    "correctIndex": 2,
+    "theory": "Residuals should be randomly scattered. A pattern (curve) indicates model misspecification.",
+    "explanation": "Curvature → relationship is non-linear → linear model is not suitable."
+  },
+  {
+    "id": "w7-q2",
+    "week": 7,
+    "question": "If residuals exhibit non-constant variance, the immediate consequence is:",
+    "options": [
+      "Biased regression coefficients",
+      "Invalid hypothesis tests and confidence intervals",
+      "Incorrect sign of slope",
+      "Perfect multicollinearity"
+    ],
+    "correctAnswer": "Invalid hypothesis tests and confidence intervals",
+    "correctIndex": 1,
+    "theory": "Heteroscedasticity affects variance estimates → distorts standard errors.",
+    "explanation": "Incorrect standard errors → invalid t-tests and confidence intervals."
+  },
+  {
+    "id": "w7-q3",
+    "week": 7,
+    "question": "If the variance of residuals increases as the value of the independent variable increases, this indicates:",
+    "options": [
+      "Heteroscedasticity",
+      "Autocorrelation",
+      "Multicollinearity",
+      "Normality"
+    ],
+    "correctAnswer": "Heteroscedasticity",
+    "correctIndex": 0,
+    "theory": "Heteroscedasticity = non-constant variance of errors.",
+    "explanation": "Increasing spread of residuals → variance not constant → heteroscedasticity."
+  },
+  {
+    "id": "w7-q4",
+    "week": 7,
+    "question": "In a multiple linear regression model, multicollinearity primarily affects:",
+    "options": [
+      "The unbiasedness of regression coefficients",
+      "The magnitude of the dependent variable",
+      "The stability and standard errors of coefficient estimates",
+      "The calculation of residuals"
+    ],
+    "correctAnswer": "The stability and standard errors of coefficient estimates",
+    "correctIndex": 2,
+    "theory": "Multicollinearity → high correlation among predictors → unstable coefficients and inflated standard errors.",
+    "explanation": "Leads to unreliable coefficient estimates → difficulty in interpretation."
+  },
+  {
+    "id": "w7-q5",
+    "week": 7,
+    "question": "In a multiple regression model with k independent variables, the overall F-test is used to test whether:",
+    "options": [
+      "All regression coefficients are individually significant",
+      "At least one independent variable is statistically significant",
+      "The intercept is equal to zero",
+      "Residuals are normally distributed"
+    ],
+    "correctAnswer": "At least one independent variable is statistically significant",
+    "correctIndex": 1,
+    "theory": "F-test checks: H₀: β₁ = β₂ = … = βₖ = 0",
+    "explanation": "Reject H₀ → at least one predictor affects dependent variable."
+  },
+  {
+    "id": "w7-q6",
+    "week": 7,
+    "question": "In a regression model with a dummy variable representing gender (Male = 1, Female = 0), the coefficient of the dummy variable represents:",
+    "options": [
+      "The average value of the dependent variable for males",
+      "The difference in mean dependent variable between males and females",
+      "The slope of the continuous independent variable",
+      "The variance of the dependent variable"
+    ],
+    "correctAnswer": "The difference in mean dependent variable between males and females",
+    "correctIndex": 1,
+    "theory": "Dummy variable coefficients measure change relative to base category.",
+    "explanation": "Female (0) is baseline → coefficient shows how much male differs from female."
+  },
+  {
+    "id": "w7-q7",
+    "week": 7,
+    "question": "In multiple regression, the adjusted R² is preferred over R² because it:",
+    "options": [
+      "Always increases when a new variable is added",
+      "Penalizes the inclusion of irrelevant independent variables",
+      "Eliminates multicollinearity",
+      "Guarantees better prediction accuracy"
+    ],
+    "correctAnswer": "Penalizes the inclusion of irrelevant independent variables",
+    "correctIndex": 1,
+    "theory": "Adjusted R² accounts for number of predictors and sample size.",
+    "explanation": "Unlike R², it decreases if irrelevant variables are added → better model selection metric."
+  },
+  {
+    "id": "w7-q8",
+    "week": 7,
+    "question": "Residual analysis is primarily used to:",
+    "options": [
+      "Estimate regression coefficients",
+      "Test multicollinearity",
+      "Validate regression model assumptions",
+      "Maximize R²"
+    ],
+    "correctAnswer": "Validate regression model assumptions",
+    "correctIndex": 2,
+    "theory": "Residuals help check: • Linearity • Constant variance • Normality • Independence",
+    "explanation": "Residual plots reveal violations → used for validating assumptions, not for coefficient estimation."
+  },
+  {
+    "id": "w7-q9",
+    "week": 7,
+    "question": "Standardized residuals are primarily used to:",
+    "options": [
+      "Detect outliers",
+      "Increase R²",
+      "Reduce bias in coefficients",
+      "Transform dependent variables"
+    ],
+    "correctAnswer": "Detect outliers",
+    "correctIndex": 0,
+    "theory": "Standardized residuals scale residuals → helps identify extreme observations.",
+    "explanation": "Values beyond ±2 or ±3 → indicate outliers."
+  },
+  {
+    "id": "w7-q10",
+    "week": 7,
+    "question": "When regression assumptions about the error term are violated, which of the following may occur?",
+    "options": [
+      "Coefficient of determination becomes zero",
+      "Hypothesis testing results become unreliable",
+      "Regression line disappears",
+      "Sample size automatically reduces"
+    ],
+    "correctAnswer": "Hypothesis testing results become unreliable",
+    "correctIndex": 1,
+    "theory": "Regression assumptions (normality, homoscedasticity, independence) ensure valid statistical inference. If violated, estimates may still exist, but inference (p-values, confidence intervals) becomes unreliable.",
+    "explanation": "Violation affects hypothesis tests → leads to incorrect conclusions → hence results become unreliable."
+  },
+  {
+    "id": "w8-q1",
+    "week": 8,
+    "question": "If the estimated probability of an event is P = 0.40, the corresponding odds are:",
+    "options": [
+      "0.4",
+      "0.67",
+      "1.5",
+      "2.5"
+    ],
+    "correctAnswer": "0.67",
+    "correctIndex": 1,
+    "theory": "Odds = P / (1 − P)",
+    "explanation": "Odds = 0.40 / 0.60 = 0.67"
+  },
+  {
+    "id": "w8-q2",
+    "week": 8,
+    "question": "If the odds of an event occurring are 3, the corresponding probability is:",
+    "options": [
+      "0.5",
+      "0.6",
+      "0.75",
+      "0.8"
+    ],
+    "correctAnswer": "0.75",
+    "correctIndex": 2,
+    "theory": "Relation: Probability = Odds / (1 + Odds)",
+    "explanation": "P = 3 / (1 + 3) = 3 / 4 = 0.75"
+  },
+  {
+    "id": "w8-q3",
+    "week": 8,
+    "question": "In logistic regression model evaluation, the difference between −2 log likelihood of the base model and the proposed model follows approximately which distribution?",
+    "options": [
+      "Chi-square distribution",
+      "t distribution",
+      "Normal distribution",
+      "F distribution"
+    ],
+    "correctAnswer": "Chi-square distribution",
+    "correctIndex": 0,
+    "theory": "Likelihood Ratio Test statistic follows chi-square distribution.",
+    "explanation": "Used to compare nested models → significance testing."
+  },
+  {
+    "id": "w8-q4",
+    "week": 8,
+    "question": "In logistic regression, the odds ratio for an independent variable measures:",
+    "options": [
+      "Change in odds for one-unit increase in predictor",
+      "Change in probability for one-unit increase",
+      "Change in mean response",
+      "Goodness of fit of the model"
+    ],
+    "correctAnswer": "Change in odds for one-unit increase in predictor",
+    "correctIndex": 0,
+    "theory": "Odds ratio = exp(β) → effect of predictor on odds.",
+    "explanation": "If OR > 1 → increase in odds If OR < 1 → decrease in odds"
+  },
+  {
+    "id": "w8-q5",
+    "week": 8,
+    "question": "In logistic regression, the relationship between predictors and probability is modeled using:",
+    "options": [
+      "Linear probability function",
+      "Exponential function",
+      "Logistic (sigmoid) function",
+      "Quadratic function"
+    ],
+    "correctAnswer": "Logistic (sigmoid) function",
+    "correctIndex": 2,
+    "theory": "Logistic function maps values to range (0,1).",
+    "explanation": "Ensures predicted probabilities remain valid."
+  },
+  {
+    "id": "w8-q6",
+    "week": 8,
+    "question": "In regression modeling, the key difference between linear regression and logistic regression is that:",
+    "options": [
+      "Both require binary dependent variables",
+      "Linear regression requires continuous dependent variable while logistic regression requires binary dependent variable",
+      "Logistic regression requires continuous dependent variable",
+      "Both require normally distributed dependent variables"
+    ],
+    "correctAnswer": "Linear regression requires continuous dependent variable while logistic regression requires binary dependent variable",
+    "correctIndex": 1,
+    "theory": "• Linear regression → predicts continuous outcomes • Logistic regression → predicts probabilities for categorical (binary) outcomes",
+    "explanation": "Linear → output is numeric Logistic → output is probability (0–1) → used for classification"
+  },
+  {
+    "id": "w8-q7",
+    "week": 8,
+    "question": "The coefficients in logistic regression are interpreted primarily using:",
+    "options": [
+      "Standardized beta coefficients",
+      "Correlation coefficients",
+      "Variance inflation factors",
+      "Odds ratios"
+    ],
+    "correctAnswer": "Odds ratios",
+    "correctIndex": 3,
+    "theory": "Logistic coefficients represent log-odds; exponentiating gives odds ratios.",
+    "explanation": "exp(β) → tells multiplicative change in odds."
+  },
+  {
+    "id": "w8-q8",
+    "week": 8,
+    "question": "The Wald test statistic used in logistic regression for testing significance of coefficients is:",
+    "options": [
+      "β / SE(β)",
+      "β² / SE(β)",
+      "SE(β) / β",
+      "β / SE(β)²"
+    ],
+    "correctAnswer": "β / SE(β)",
+    "correctIndex": 0,
+    "theory": "Wald statistic evaluates significance of individual coefficients.",
+    "explanation": "Test statistic: Z = β / SE(β) Used to compute p-value."
+  },
+  {
+    "id": "w8-q9",
+    "week": 8,
+    "question": "Which measure is primarily used to assess model fit in logistic regression instead of the sum of squared errors used in linear regression?",
+    "options": [
+      "Adjusted R²",
+      "Mean absolute error",
+      "−2 Log Likelihood",
+      "Mean squared error"
+    ],
+    "correctAnswer": "−2 Log Likelihood",
+    "correctIndex": 2,
+    "theory": "Logistic regression uses likelihood-based estimation instead of minimizing squared errors.",
+    "explanation": "Model fit is evaluated using likelihood → commonly −2LL (deviance)."
+  },
+  {
+    "id": "w8-q10",
+    "week": 8,
+    "question": "Which statistical test is used to evaluate the overall significance of the logistic regression model?",
+    "options": [
+      "F test",
+      "t test",
+      "G test",
+      "z test"
+    ],
+    "correctAnswer": "G test",
+    "correctIndex": 2,
+    "theory": "G-test (Likelihood Ratio Test) compares full model vs null model.",
+    "explanation": "Uses difference in log-likelihood → checks if model improves prediction."
+  },
+  {
+    "id": "w9-q1",
+    "week": 9,
+    "question": "In a binary classification confusion matrix, which component represents records where the model predicts class “1” but the actual class is “0”?",
+    "options": [
+      "False Positive",
+      "True Positive",
+      "False Negative",
+      "True Negative"
+    ],
+    "correctAnswer": "False Positive",
+    "correctIndex": 0,
+    "theory": "Confusion matrix components: • TP → predicted 1, actual 1 • FP → predicted 1, actual 0 • FN → predicted 0, actual 1 • TN → predicted 0, actual 0",
+    "explanation": "Predicted positive but actually negative → False Positive."
+  },
+  {
+    "id": "w9-q2",
+    "week": 9,
+    "question": "In a second-order regression model with one predictor variable, which additional term is included?",
+    "options": [
+      "x",
+      "x²",
+      "y²",
+      "xy"
+    ],
+    "correctAnswer": "x²",
+    "correctIndex": 1,
+    "theory": "Second-order model introduces curvature using squared term.",
+    "explanation": "Model: y = β₀ + β₁x + β₂x² + ε"
+  },
+  {
+    "id": "w9-q3",
+    "week": 9,
+    "question": "In an ROC curve, the x-axis represents:",
+    "options": [
+      "Sensitivity",
+      "Precision",
+      "False Positive Rate",
+      "Accuracy"
+    ],
+    "correctAnswer": "False Positive Rate",
+    "correctIndex": 2,
+    "theory": "ROC: • X-axis → FPR = FP / (FP + TN) • Y-axis → TPR (Recall)",
+    "explanation": "ROC plots trade-off between sensitivity and false positives."
+  },
+  {
+    "id": "w9-q4",
+    "week": 9,
+    "question": "In regression analysis, an interaction term between two variables x₁ and x₂ is represented as:",
+    "options": [
+      "x₁ + x₂",
+      "x₁ − x₂",
+      "x₁x₂",
+      "x₁ / x₂"
+    ],
+    "correctAnswer": "x₁x₂",
+    "correctIndex": 2,
+    "theory": "Interaction term captures combined effect of variables.",
+    "explanation": "Product term (x₁x₂) represents interaction."
+  },
+  {
+    "id": "w9-q5",
+    "week": 9,
+    "question": "Reducing the cutoff value from 0.50 to 0.30 will generally:",
+    "options": [
+      "Increase false negatives",
+      "Decrease sensitivity",
+      "Increase specificity",
+      "Increase predicted positives"
+    ],
+    "correctAnswer": "Increase predicted positives",
+    "correctIndex": 3,
+    "theory": "Lower threshold → easier to classify as positive.",
+    "explanation": "More observations labeled positive → predicted positives increase."
+  },
+  {
+    "id": "w9-q6",
+    "week": 9,
+    "question": "The first-order regression model with one predictor variable is represented as:",
+    "options": [
+      "y = β₀ + β₁x₁ + ε",
+      "y = β₀ + β₁x₁ + β₂x₂ + ε",
+      "y = β₁x₁ + ε",
+      "y = β₁x₁² + ε"
+    ],
+    "correctAnswer": "y = β₀ + β₁x₁ + ε",
+    "correctIndex": 0,
+    "theory": "First-order model → linear relationship with intercept.",
+    "explanation": "Includes intercept and one predictor."
+  },
+  {
+    "id": "w9-q7",
+    "week": 9,
+    "question": "Which metric is most useful when false negatives are very costly (e.g., disease detection)?",
+    "options": [
+      "Accuracy",
+      "Specificity",
+      "Sensitivity",
+      "Misclassification rate"
+    ],
+    "correctAnswer": "Sensitivity",
+    "correctIndex": 2,
+    "theory": "Sensitivity minimizes false negatives.",
+    "explanation": "In critical cases (like disease), missing a positive is dangerous → maximize recall."
+  },
+  {
+    "id": "w9-q8",
+    "week": 9,
+    "question": "Which metric measures the proportion of actual positives correctly identified?",
+    "options": [
+      "Precision",
+      "Recall (Sensitivity)",
+      "Specificity",
+      "Accuracy"
+    ],
+    "correctAnswer": "Recall (Sensitivity)",
+    "correctIndex": 1,
+    "theory": "Recall = TP / (TP + FN)",
+    "explanation": "Measures how many actual positives are captured."
+  },
+  {
+    "id": "w9-q9",
+    "week": 9,
+    "question": "Which of the following correctly defines classification accuracy?",
+    "options": [
+      "(TP + FP) / Total",
+      "(TP + TN) / Total",
+      "(FP + FN) / Total",
+      "TP / (TP + FN)"
+    ],
+    "correctAnswer": "(TP + TN) / Total",
+    "correctIndex": 1,
+    "theory": "Accuracy = proportion of correct predictions.",
+    "explanation": "Correct predictions = TP + TN → divide by total observations."
+  },
+  {
+    "id": "w9-q10",
+    "week": 9,
+    "question": "Which value of AUC (Area Under Curve) represents a perfect classifier?",
+    "options": [
+      "0.0",
+      "0.5",
+      "0.75",
+      "1.0"
+    ],
+    "correctAnswer": "1.0",
+    "correctIndex": 3,
+    "theory": "AUC measures separability: • 1 → perfect • 0.5 → random",
+    "explanation": "Perfect classifier distinguishes all classes correctly → AUC = 1."
+  },
+  {
+    "id": "w10-q1",
+    "week": 10,
+    "question": "A Chi-square test shows significance, but several expected frequencies are below 5. What is the most appropriate action?",
+    "options": [
+      "Ignore the issue",
+      "Combine categories",
+      "Increase significance level",
+      "Use regression"
+    ],
+    "correctAnswer": "Combine categories",
+    "correctIndex": 1,
+    "theory": "Chi-square assumption: expected frequency ≥ 5.",
+    "explanation": "Low expected counts → merge categories to satisfy assumption."
+  },
+  {
+    "id": "w10-q2",
+    "week": 10,
+    "question": "A marketer uses clustering to segment customers but finds unstable clusters. The most likely issue is:",
+    "options": [
+      "Too many observations",
+      "Poor variable selection",
+      "High significance level",
+      "Low degrees of freedom"
+    ],
+    "correctAnswer": "Poor variable selection",
+    "correctIndex": 1,
+    "theory": "Relevant features are crucial for meaningful clustering.",
+    "explanation": "Irrelevant/noisy variables → inconsistent clusters."
+  },
+  {
+    "id": "w10-q3",
+    "week": 10,
+    "question": "A researcher wants to test whether region (categorical variable) and investment type (categorical variable) are related. Which test is most appropriate?",
+    "options": [
+      "Chi-square test of independence",
+      "t-test",
+      "ANOVA",
+      "z-test"
+    ],
+    "correctAnswer": "Chi-square test of independence",
+    "correctIndex": 0,
+    "theory": "Chi-square test is used to check association between two categorical variables.",
+    "explanation": "Both variables are categorical → use chi-square test of independence."
+  },
+  {
+    "id": "w10-q4",
+    "week": 10,
+    "question": "Cluster analysis may give misleading results when:",
+    "options": [
+      "Data is standardized",
+      "Variables are correlated",
+      "Variables are on different scales",
+      "Sample size is large"
+    ],
+    "correctAnswer": "Variables are on different scales",
+    "correctIndex": 2,
+    "theory": "Distance-based methods are sensitive to scale differences.",
+    "explanation": "Unscaled variables distort distance → incorrect clustering."
+  },
+  {
+    "id": "w10-q5",
+    "week": 10,
+    "question": "Degrees of freedom in a contingency table with 4 rows and 3 columns:",
+    "options": [
+      "6",
+      "12",
+      "5",
+      "7"
+    ],
+    "correctAnswer": "6",
+    "correctIndex": 0,
+    "theory": "Formula: df = (r − 1)(c − 1)",
+    "explanation": "df = (4−1)(3−1) = 3 × 2 = 6"
+  },
+  {
+    "id": "w10-q6",
+    "week": 10,
+    "question": "In a contingency table, if row and column variables are independent, then:",
+    "options": [
+      "Observed = Expected",
+      "Observed > Expected",
+      "Observed < Expected",
+      "Cannot be compared"
+    ],
+    "correctAnswer": "Observed = Expected",
+    "correctIndex": 0,
+    "theory": "Under independence, expected frequencies match observed (in theory).",
+    "explanation": "Deviation between observed and expected indicates dependence."
+  },
+  {
+    "id": "w10-q7",
+    "week": 10,
+    "question": "Standardization transforms data so that:",
+    "options": [
+      "Mean = 0 and standard deviation = 1",
+      "Mean = 1",
+      "Variance = 0",
+      "Values increase"
+    ],
+    "correctAnswer": "Mean = 0 and standard deviation = 1",
+    "correctIndex": 0,
+    "theory": "Standardization (Z-score): Z = (X − μ) / σ",
+    "explanation": "Centers data at 0 and scales to unit variance."
+  },
+  {
+    "id": "w10-q8",
+    "week": 10,
+    "question": "Which method is most sensitive to outliers in clustering?",
+    "options": [
+      "Hierarchical clustering",
+      "K-means clustering",
+      "Chi-square test",
+      "Regression"
+    ],
+    "correctAnswer": "K-means clustering",
+    "correctIndex": 1,
+    "theory": "K-means uses mean → highly affected by extreme values.",
+    "explanation": "Outliers shift centroids → unstable clusters."
+  },
+  {
+    "id": "w10-q9",
+    "week": 10,
+    "question": "Which situation best suits cluster analysis?",
+    "options": [
+      "Predicting sales",
+      "Grouping customers based on behavior",
+      "Testing independence",
+      "Estimating mean"
+    ],
+    "correctAnswer": "Grouping customers based on behavior",
+    "correctIndex": 1,
+    "theory": "Clustering is unsupervised learning → grouping similar data points.",
+    "explanation": "Used for segmentation tasks."
+  },
+  {
+    "id": "w10-q10",
+    "week": 10,
+    "question": "Which situation violates Chi-square assumptions?",
+    "options": [
+      "Categorical data",
+      "Independent observations",
+      "Expected frequency < 5",
+      "Large sample size"
+    ],
+    "correctAnswer": "Expected frequency < 5",
+    "correctIndex": 2,
+    "theory": "Chi-square requires adequate expected counts.",
+    "explanation": "Small expected values → unreliable test results."
+  },
+  {
+    "id": "w11-q1",
+    "week": 11,
+    "question": "Categorical variable dissimilarity is based on:",
+    "options": [
+      "Ratio of mismatches",
+      "Mean difference",
+      "Variance",
+      "Correlation"
+    ],
+    "correctAnswer": "Ratio of mismatches",
+    "correctIndex": 0,
+    "theory": "For categorical data, dissimilarity is computed as proportion of unequal values.",
+    "explanation": "Mismatch count / total variables → dissimilarity."
+  },
+  {
+    "id": "w11-q2",
+    "week": 11,
+    "question": "Consider two centroids: C₁ = (1,1), C₂ = (5,5). A point P = (2,3). Which cluster will P belong to (using Euclidean distance)?",
+    "options": [
+      "Cluster 1",
+      "Cluster 2",
+      "Both equally",
+      "Cannot determine"
+    ],
+    "correctAnswer": "Cluster 1",
+    "correctIndex": 0,
+    "theory": "Assign to nearest centroid using Euclidean distance.",
+    "explanation": "Distance to C₁ = √[(2−1)² + (3−1)²] = √5 Distance to C₂ = √[(2−5)² + (3−5)²] = √13 √5 < √13 → closer to Cluster 1"
+  },
+  {
+    "id": "w11-q3",
+    "week": 11,
+    "question": "Given log-transformed values: Object 1 = 2.65, Object 2 = 1.34, Maximum = 3.08, Minimum = 1.34. Find normalized dissimilarity:",
+    "options": [
+      "0.5",
+      "0.75",
+      "1.0",
+      "0.25"
+    ],
+    "correctAnswer": "0.75",
+    "correctIndex": 1,
+    "theory": "Normalized distance: |x₁ − x₂| / (max − min)",
+    "explanation": "|2.65 − 1.34| = 1.31 Range = 3.08 − 1.34 = 1.74 Dissimilarity = 1.31 / 1.74 ≈ 0.75"
+  },
+  {
+    "id": "w11-q4",
+    "week": 11,
+    "question": "If all values of a variable are missing, what should be done?",
+    "options": [
+      "Replace with mean",
+      "Ignore missing values",
+      "Remove variable",
+      "Normalize"
+    ],
+    "correctAnswer": "Remove variable",
+    "correctIndex": 2,
+    "theory": "A variable with all missing values provides no information.",
+    "explanation": "Cannot impute meaningfully → best to remove it."
+  },
+  {
+    "id": "w11-q5",
+    "week": 11,
+    "question": "If max = 3.08 and min = 1.34, normalization denominator is:",
+    "options": [
+      "1.74",
+      "2.08",
+      "3.08",
+      "1.0"
+    ],
+    "correctAnswer": "1.74",
+    "correctIndex": 0,
+    "theory": "Normalization uses: (max − min)",
+    "explanation": "3.08 − 1.34 = 1.74"
+  },
+  {
+    "id": "w11-q6",
+    "week": 11,
+    "question": "If two objects match perfectly in a categorical variable, dissimilarity is:",
+    "options": [
+      "1.0",
+      "0.0",
+      "−1",
+      "Undefined"
+    ],
+    "correctAnswer": "0.0",
+    "correctIndex": 1,
+    "theory": "Perfect match → no difference → zero dissimilarity.",
+    "explanation": "No mismatch → distance = 0."
+  },
+  {
+    "id": "w11-q7",
+    "week": 11,
+    "question": "In cluster analysis, dissimilarity between two objects is:",
+    "options": [
+      "Always negative",
+      "Always zero",
+      "Non-negative and increases with difference",
+      "Equal to correlation"
+    ],
+    "correctAnswer": "Non-negative and increases with difference",
+    "correctIndex": 2,
+    "theory": "Dissimilarity measures (distance metrics) are always ≥ 0 and increase as objects become more different.",
+    "explanation": "Distance cannot be negative → larger distance = more dissimilarity."
+  },
+  {
+    "id": "w11-q8",
+    "week": 11,
+    "question": "The objective function in K-means minimizes:",
+    "options": [
+      "Between-cluster distance",
+      "Sum of squared distances within clusters",
+      "Correlation",
+      "Variance between clusters"
+    ],
+    "correctAnswer": "Sum of squared distances within clusters",
+    "correctIndex": 1,
+    "theory": "K-means minimizes within-cluster variance.",
+    "explanation": "Objective: minimize Σ||x − centroid||²"
+  },
+  {
+    "id": "w11-q9",
+    "week": 11,
+    "question": "Two objects are described by 4 categorical variables. They match in 3 variables and differ in 1 variable. What is the dissimilarity?",
+    "options": [
+      "0.25",
+      "0.5",
+      "0.75",
+      "1.0"
+    ],
+    "correctAnswer": "0.25",
+    "correctIndex": 0,
+    "theory": "Dissimilarity = mismatches / total variables",
+    "explanation": "1 / 4 = 0.25"
+  },
+  {
+    "id": "w11-q10",
+    "week": 11,
+    "question": "Why are ordinal variables standardized to [0,1]?",
+    "options": [
+      "Increase variance",
+      "Reduce sample size",
+      "Improve correlation",
+      "Different variable scales need normalization"
+    ],
+    "correctAnswer": "Different variable scales need normalization",
+    "correctIndex": 3,
+    "theory": "Standardization ensures all variables contribute equally in distance calculations.",
+    "explanation": "Without scaling → variables with larger ranges dominate."
+  },
+  {
+    "id": "w12-q1",
+    "week": 12,
+    "question": "CART follows which approach while building trees?",
+    "options": [
+      "Top-down greedy",
+      "Bottom-up greedy",
+      "Random search",
+      "Backtracking"
+    ],
+    "correctAnswer": "Top-down greedy",
+    "correctIndex": 0,
+    "theory": "CART builds tree recursively by choosing best split at each step.",
+    "explanation": "Starts from root → splits downward → greedy decisions at each node."
+  },
+  {
+    "id": "w12-q2",
+    "week": 12,
+    "question": "Gain ratio is used to:",
+    "options": [
+      "Increase bias",
+      "Normalize dataset",
+      "Reduce dataset size",
+      "Remove bias of information gain"
+    ],
+    "correctAnswer": "Remove bias of information gain",
+    "correctIndex": 3,
+    "theory": "Gain Ratio adjusts Information Gain by intrinsic information.",
+    "explanation": "Penalizes attributes with many values."
+  },
+  {
+    "id": "w12-q3",
+    "week": 12,
+    "question": "In decision tree algorithm, attribute selection method is used to:",
+    "options": [
+      "Clean data",
+      "Choose best splitting attribute",
+      "Remove outliers",
+      "Normalize features"
+    ],
+    "correctAnswer": "Choose best splitting attribute",
+    "correctIndex": 1,
+    "theory": "Attribute selection measures (Information Gain, Gini, Gain Ratio) help select the best feature for splitting.",
+    "explanation": "Decision trees split data based on feature that gives best separation."
+  },
+  {
+    "id": "w12-q4",
+    "week": 12,
+    "question": "In hierarchical clustering, HAC stands for:",
+    "options": [
+      "Hierarchical Analytical Clustering",
+      "Hierarchical Agglomerative Clustering",
+      "Hybrid Agglomerative Clustering",
+      "High Accuracy Clustering"
+    ],
+    "correctAnswer": "Hierarchical Agglomerative Clustering",
+    "correctIndex": 1,
+    "theory": "HAC builds clusters by merging smaller clusters.",
+    "explanation": "Bottom-up clustering approach."
+  },
+  {
+    "id": "w12-q5",
+    "week": 12,
+    "question": "Information gain is biased towards:",
+    "options": [
+      "Attributes with many values",
+      "Attributes with fewer values",
+      "Continuous attributes only",
+      "Binary attributes only"
+    ],
+    "correctAnswer": "Attributes with many values",
+    "correctIndex": 0,
+    "theory": "Information Gain favors attributes with many distinct values.",
+    "explanation": "Leads to overfitting → corrected using Gain Ratio."
+  },
+  {
+    "id": "w12-q6",
+    "week": 12,
+    "question": "LabelEncoder in Python is used for:",
+    "options": [
+      "Scaling data",
+      "Encoding categorical variables",
+      "Feature selection",
+      "Data splitting"
+    ],
+    "correctAnswer": "Encoding categorical variables",
+    "correctIndex": 1,
+    "theory": "LabelEncoder converts categories into numeric labels.",
+    "explanation": "Example: Male → 0, Female → 1."
+  },
+  {
+    "id": "w12-q7",
+    "week": 12,
+    "question": "The Euclidean distance formula is used to:",
+    "options": [
+      "Measure similarity",
+      "Normalize data",
+      "Measure dissimilarity",
+      "Reduce dimensions"
+    ],
+    "correctAnswer": "Measure dissimilarity",
+    "correctIndex": 2,
+    "theory": "Distance metrics quantify how different two points are.",
+    "explanation": "Higher distance → more dissimilar."
+  },
+  {
+    "id": "w12-q8",
+    "week": 12,
+    "question": "The function fit_transform() in encoding:",
+    "options": [
+      "Only fits model",
+      "Only transforms data",
+      "Fits and transforms data",
+      "Deletes missing values"
+    ],
+    "correctAnswer": "Fits and transforms data",
+    "correctIndex": 2,
+    "theory": "fit() learns parameters, transform() applies them.",
+    "explanation": "fit_transform() combines both steps in one call."
+  },
+  {
+    "id": "w12-q9",
+    "week": 12,
+    "question": "The Gini index is mainly used for:",
+    "options": [
+      "Clustering",
+      "Classification",
+      "Regression only",
+      "Sampling"
+    ],
+    "correctAnswer": "Classification",
+    "correctIndex": 1,
+    "theory": "Gini index measures impurity in classification tasks.",
+    "explanation": "Lower Gini → purer node → better split."
+  },
+  {
+    "id": "w12-q10",
+    "week": 12,
+    "question": "Which of the following ensures binary splits in decision trees?",
+    "options": [
+      "Information gain",
+      "Gain ratio",
+      "Gini index",
+      "Entropy"
+    ],
+    "correctAnswer": "Gini index",
+    "correctIndex": 2,
+    "theory": "CART algorithm (uses Gini) produces binary splits.",
+    "explanation": "Each node splits into exactly two branches."
+  }
+]

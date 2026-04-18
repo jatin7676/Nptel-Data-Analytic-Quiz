@@ -1,0 +1,1161 @@
+1 | P a g e
+WEEK 1: ASSIGNMENT 1
+Q1. Data analytics is best defined as:
+a) Collection of large volumes of data
+b) Storage of structured and unstructured data
+c) Scientific process of transforming data into insights for decision-making
+d) Visualization of data using graphs
+Q2. Which of the following represents the correct order of data analytics types based on
+workflow?
+a) Predictive → Descriptive → Prescriptive → Diagnostic
+b) Descriptive → Diagnostic → Predictive → Prescriptive
+c) Diagnostic → Descriptive → Prescriptive → Predictive
+d) Descriptive → Predictive → Diagnostic → Prescriptive
+Q3. Under which level of measurement does the variable “height of a person” fall?
+a) Nominal
+b) Ordinal
+c) Interval
+d) Ratio
+Q4. In Python (Pandas), which command is used to select rows by integer position?
+a) df.loc[]
+b) df.select()
+c) df.iloc[]
+d) df.index[]
+Q5. Which of the following is NOT a benefit of using Jupyter Notebook?
+a) Easy documentation
+b) User-friendly interface
+c) Faster hardware execution
+d) Web-based code editing
+Q6. The arithmetic mean is NOT appropriate for which type of data?
+a) Interval
+b) Ratio
+c) Ordinal
+d) Nominal
+NPTEL Online Certification Course
+Indian Institute of Technology Roorkee
+Course Name: Data Analytics with Python
+Instructor: Prof. A. Ramesh
+
+-- 1 of 30 --
+
+2 | P a g e
+Q7. If a distribution is positively skewed, which relationship holds true?
+a) Mean < Median < Mode
+b) Mode < Median < Mean
+c) Mean = Median = Mode
+d) Median < Mean < Mode
+Q8. Which measure is used to compare relative dispersion between two datasets?
+a) Variance
+b) Standard deviation
+c) Range
+d) Coefficient of variation
+Q9. A dataset has a mean of 50 and a standard deviation of 10. According to the
+Empirical Rule, approximately what percentage of observations lie between 30 and
+70?
+a) 68%
+b) 75%
+c) 95%
+d) 99.7%
+Q10. Consider the following Python code:
+“x = [10, 20, 30]
+y = x
+y.append(40)
+print(len(x))”
+What will be the output?
+a) 3
+b) 4
+c) Error
+d) 1
+
+-- 2 of 30 --
+
+3 | P a g e
+********** End of the Page ************
+
+-- 3 of 30 --
+
+1 | P a g e
+WEEK 2: ASSIGNMENT 2
+Q1 Which distribution is most appropriate for rare events occurring over a fixed
+interval?
+a) Binomial
+b) Normal
+c) Poisson
+d) Uniform
+Q2 A fair coin is tossed twice. What is the probability of getting exactly one head?
+a) 0.25
+b) 0.50
+c) 0.75
+d) 1.00
+Q3 Which distribution is commonly used to model the time between events in a
+Poisson process?
+a) Binomial distribution
+b) Exponential distribution
+c) Uniform distribution
+d) Chi-square distribution
+Q4 Which of the following is a discrete probability distribution?
+a) Normal distribution
+b) Poisson distribution
+c) Exponential distribution
+d) Gamma distribution
+Q5 If a binomial distribution has n = 10 and p = 0.4, what is the mean?
+a) 2
+b) 4
+c) 6
+d) 10
+Q6 In a hypergeometric distribution, sampling is done:
+a) Without replacement
+b) With replacement
+c) With constant probability
+d) From infinite population
+Q7 What will be the output of the following code:
+“from scipy.stats import poisson
+print(poisson.var(4))”
+a) 2
+b) 4
+c) 8
+d) 16
+NPTEL Online Certification Course
+Indian Institute of Technology Roorkee
+Course Name: Data Analytics with Python
+Instructor: Prof. A. Ramesh
+
+-- 4 of 30 --
+
+2 | P a g e
+Q8 The mean and variance of a Poisson distribution are:
+a) μ and μ²
+b) √ λ and λ
+c) λ and √λ
+d) λ and λ
+Q9 Consider the following Python code:
+“from scipy.stats import norm
+print(norm.pdf(0))”
+What will be the output?
+a) 0
+b) 0.25
+c) 0.399
+d) 1.000
+Q10 Consider the following Python code:
+“import scipy.stats as stats
+print(round(stats.norm.cdf(0),2))”
+What will be the output?
+a) 0.00
+b) 0.25
+c) 0.50
+d) 1.00
+********** End of the Page ************
+
+-- 5 of 30 --
+
+1 | P a g e
+WEEK 3: ASSIGNMENT 3
+Q1 Let a population have mean μ = 50 and variance σ² = 100. For samples of size n = 25,
+the variance of the sampling distribution of the mean is:
+a) 100
+b) 20
+c) 4
+d) 25
+Q2 Which statement about the Central Limit Theorem is FALSE?
+a) It applies to the sample mean
+b) It requires normal population
+c) Approximation improves as n increases
+d) Sampling distribution tends to normality
+Q3 If P = 0.6 and n = 150, what is the standard deviation of the sampling distribution of
+p ̂ ?
+a) 0.04
+b) 0.05
+c) 0.06
+d) 0.08
+Q4 A sample of size 36 has mean 80 and population standard deviation 12. The margin of
+error for a 95% CI is:
+a) 2
+b) 3.92
+c) 4
+d) 6
+Q5 Which of the following estimators is unbiased?
+a) Sample standard deviation
+b) Sample variance
+c) Sample range
+d) Sample median
+Q6 The width of a confidence interval for the population mean will decrease when:
+a) Confidence level increases
+b) Sample size increases
+c) Population variance increases
+d) Sample mean increases
+Q7 A 95% CI for a mean is (46.5, 51.5). Which statement is correct?
+(a) The population mean has a 95% probability of lying in the interval
+(b) 95% of sample observations lie in the interval
+(c) 95% of confidence intervals constructed in repeated sampling contain μ
+(d) The confidence level equals the sample mean
+NPTEL Online Certification Course
+Indian Institute of Technology Roorkee
+Course Name: Data Analytics with Python
+Instructor: Prof. A. Ramesh
+
+-- 6 of 30 --
+
+2 | P a g e
+Q8 When σ² is unknown and sample size is small, the appropriate distribution for CI
+estimation of μ is:
+a) Z distribution
+b) Chi-square distribution
+c) F distribution
+d) t distribution
+Q9 A variable is normally distributed with:
+Mean (μ) = 50
+Standard deviation (σ) = 10
+What is the Z-score for a value of 65?
+a) 1.0
+b) 1.5
+c) 2.0
+d) 2.5
+Q10 A sample of size 16 is drawn from a normal population. The chi-square statistic for
+variance estimation has degrees of freedom equal to:
+a) 15
+b) 16
+c) 14
+d) 30
+********** End of the Page ************
+
+-- 7 of 30 --
+
+1 | P a g e
+WEEK 4: ASSIGNMENT 4
+Q1 Given:
+x̄ = 32, μ₀ = 30, σ = 10, n = 30, α = 0.05
+Test: H₀: μ ≤ 30 vs H₁: μ > 30
+The calculated z-value is closest to:
+a) 0.87
+b) 1.09
+c) 1.64
+d) 2.05
+Q2 For a one-tailed test at α = 0.05, if p-value = 0.137, the correct decision is:
+a) Reject H₀
+b) Accept H₀
+c) Do not reject H₀
+d) Insufficient data
+Q3 Rejecting a true null hypothesis is called:
+a) Type II error
+b) Power of the test
+c) Type I error
+d) Sampling error
+Q4 If the sample size is fixed and α is decreased, then β will:
+a) Decrease
+b) Increase
+c) Remain unchanged
+d) Become zero
+Q5 A sample of 120 accidents shows 67 due to drunk driving.
+Test H₀: p = 0.5 vs H₁: p ≠ 0.5
+The test statistic z is closest to:
+a) 0.98
+b) 1.15
+c) 1.28
+d) 1.64
+Q6 If in a z test, the p-value = 0.2006 and α = 0.05, the decision is:
+a) Reject H₀
+b) Not enough evidences
+c) Do not reject H₀
+d) Increase sample size
+Q7 If σ₁² and σ₂² are known, the appropriate test statistic for μ₁ − μ₂ is:
+a) t statistic
+b) χ² statistic
+c) z statistic
+d) F statistic
+NPTEL Online Certification Course
+Indian Institute of Technology Roorkee
+Course Name: Data Analytics with Python
+Instructor: Prof. A. Ramesh
+
+-- 8 of 30 --
+
+2 | P a g e
+Q8 Which hypothesis must always contain equality?
+a) Alternative hypothesis
+b) Research hypothesis
+c) Null hypothesis
+d) Working hypothesis
+Q9 Which action reduces both Type I and Type II errors simultaneously?
+a) Increasing α
+b) Decreasing α
+c) Increasing sample size
+d) Changing tail of test
+Q10 In the past, 60% of the tourists who visited Delhi went to see Agra City. The
+management of Agra City recently undertook an extensive promotional campaign.
+They are interested in determining whether the promotional campaign actually
+increased the proportion of tourists visiting Agra City. The correct set of hypotheses is
+a) H0: P > 0.60 Ha: P ≤ 0.60
+b) H0: P < 0.45 Ha: P ≥ 0.45
+c) H0: P ≥ 0.45 Ha: P < 0.45
+d) H0: P ≤ 0.60 Ha: P > 0.60
+********** End of the Page ************
+
+-- 9 of 30 --
+
+WEEK 5: ASSIGNMENT 5
+Q1 In testing H₀: μ = 20 vs H₁: μ > 20 with α = 0.05, the rejection region for a Z test is:
+a) Z < −1.96
+b) Z > 1.645
+c) |Z| > 1.96
+d) Z < −1.645
+Q2 Given
+𝑠1
+2 = 16, 𝑛1 = 10𝑠2
+2 = 25, 𝑛2 = 15
+Degrees of freedom (approx.) is closest to:
+a) 18
+b) 20
+c) 22
+d) 24
+Q3 Given that the sample size (n) = 36, sample mean = 34.6, population standard
+deviation (σ) = 12
+Ho: μ ≤ 30
+Ha: μ > 30
+If the test is done at 95% confidence, the null hypothesis should _________
+a). not be rejected
+b). be rejected
+c). Not enough information is given to answer this question
+d). None of these alternatives is
+Q4 Which test is appropriate?
+σ unknown, n = 45, normal population
+a) Z-test using σ (Population Standard Deviation)
+b) Z-test using s (Sample Standard Deviation)
+c) t-test
+d) F-test
+Q5 ANOVA is preferred over multiple t-tests because it:
+a) Reduces Type II error
+b) Eliminates assumptions
+c) Controls family-wise Type I error
+d) Works only for large samples
+Q6 In context of ANOVA, if treatment means are far apart relative to within-group
+variability, F value will be:
+a) Close to 0
+b) Close to 1
+c) Large
+d) Negative
+1 | Page
+
+-- 10 of 30 --
+
+Q7 If Tukey’s HSD critical difference = 3.5, then two means of 18 and 14:
+a) Not significantly different
+b) Significantly different
+c) Need LSD test
+d) Require larger sample
+Q8 The partial ANOVA table is given below:
+Source 	SS 	df
+Treatments 	240 	?
+Error 	120 	12
+Total 	360 	?
+The number of treatments = 4
+Find the Mean Square Due to Treatments:
+a) 60
+b) 80
+c) 120
+d) 240
+Q9 For the give table in question no 8, the total degrees of freedom is:
+a) 12
+b) 16
+c) 15
+d) 360
+Q10 	For the data in question 8, The calculated F-statistic is:
+a) 4
+b) 6
+c) 8
+d) 12
+********** End of the Page ************
+2 | Page
+
+-- 11 of 30 --
+
+Week 6: Assignment 6
+The due date for submitting this assignment has passed.
+Due on 2026-03-04, 23:59 IST.
+Assignment submitted on 2026-02-28, 00:46 IST
+1 point
+In a two-way ANOVA,
+if SSA = 180,
+SSB = 120,
+SSAB = 60,
+then SSE equals:
+300.0
+360.0
+420.0
+Cannot be determined
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Cannot be determined
+1 point
+Which of the following designs is the only design capable of detecting interaction effects?
+One-way ANOVA
+Randomized block design
+Factorial design
+Paired t-test
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Factorial design
+1 point
+In Randomized Block Design (RBD), each treatment appears:
+Once in each block
+Randomly multiple times
+In only one block
+Only in selected blocks
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Once in each block
+1 point
+In a Regression:
+SSR (Sum Square Regression) = 200
+Number of Independent variable =5
+SSE (Sum Square Error) = 60
+Total no of observation =16
+What is the F-statistic?
+3.33
+4.25
+5.56
+6.67
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+6.67
+1 point
+Least squares method minimizes:
+∑| residuals |
+∑(residuals)
+
+-- 12 of 30 --
+
+∑(residuals²)
+∑(y²)
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+∑(residuals²)
+1 point
+A general linear model can include transformed predictors (z₁, z₂, …). These represent:
+Only interaction terms
+Only polynomial terms
+Any function of original predictors
+Dummy variables only
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Any function of original predictors
+1 point
+In Randomized Block Design (RBD) the purpose of blocking is to:
+Increase within-group variation
+Remove nuisance variation
+Increase error variance
+Increase Type II error
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Remove nuisance variation
+1 point
+In simple linear regression, the coefficient b(slope) represents:
+Average value of Y
+Change in Y for a one-unit change in X
+Change in X for a one-unit change in Y
+Total variation in data
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Change in Y for a one-unit change in X
+1 point
+What is the purpose of this following command?
+tbl = pd.read_excel("C:/Users/Somi/Documents/regr.xlsx")
+To read an Excel dataset into a pandas DataFrame
+To create a new Excel file
+To export regression results to Excel
+To convert a DataFrame into a NumPy array
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+To read an Excel dataset into a pandas DataFrame
+1 point
+If the 95% confidence interval for β1 does not include 0, then:
+Model is incorrect
+Residuals are normal
+Slope is statistically significant
+Intercept is zero
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Slope is statistically significant
+
+-- 13 of 30 --
+
+Week 7: Assignment 7
+The due date for submitting this assignment has passed.
+Due on 2026-03-11, 23:59 IST.
+Assignment submitted on 2026-02-28, 00:42 IST
+1 point
+When regression assumptions about the error term are violated, which of the following may occur?
+Coefficient of determination becomes zero
+Hypothesis testing results become unreliable
+Regression line disappears
+Sample size automatically reduces
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Hypothesis testing results become unreliable
+1 point
+Residual analysis is primarily used to:
+Estimate regression coefficients
+Test multicollinearity
+Validate regression model assumptions
+Maximize R²
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Validate regression model assumptions
+1 point
+If the variance of residuals increases as the value of the independent variable increases, this indicates:
+Heteroscedasticity
+Autocorrelation
+Multicollinearity
+Normality
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Heteroscedasticity
+1 point
+A residual plot showing a clear curved pattern suggests:
+The model fits perfectly
+Constant variance exists
+A linear model may be inappropriate
+Errors are normally distributed
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+A linear model may be inappropriate
+1 point
+Standardized residuals are primarily used to:
+Detect outliers
+Increase R²
+Reduce bias in coefficients
+Transform dependent variables
+No, the answer is incorrect.
+Score: 0
+Accepted Answers:
+Detect outliers
+1 point
+If residuals exhibit non-constant variance, the immediate consequence is:
+Biased regression coefficients
+Invalid hypothesis tests and confidence intervals
+Incorrect sign of slope
+
+-- 14 of 30 --
+
+Perfect multicollinearity
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Invalid hypothesis tests and confidence intervals
+1 point
+In a multiple linear regression model, multicollinearity primarily affects:
+The unbiasedness of regression coefficients
+The magnitude of the dependent variable
+The stability and standard errors of coefficient estimates
+The calculation of residuals
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+The stability and standard errors of coefficient estimates
+1 point
+In multiple regression, the adjusted R² is preferred over R² because it:
+Always increases when a new variable is added
+Penalizes the inclusion of irrelevant independent variables
+Eliminates multicollinearity
+Guarantees better prediction accuracy
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Penalizes the inclusion of irrelevant independent variables
+1 point
+In a multiple regression model with k independent variables, the overall F-test is used to test whether:
+All regression coefficients are individually significant
+At least one independent variable is statistically significant
+The intercept is equal to zero
+Residuals are normally distributed
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+At least one independent variable is statistically significant
+1 point
+In a regression model with a dummy variable representing gender (Male = 1, Female = 0), the coefficient of
+the dummy variable represents:
+The average value of the dependent variable for males
+The difference in mean dependent variable between males and females
+The slope of the continuous independent variable
+The variance of the dependent variable
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+The difference in mean dependent variable between males and females
+
+-- 15 of 30 --
+
+Week 8: Assignment 8
+The due date for submitting this assignment has passed.
+Due on 2026-03-18, 23:59 IST.
+Assignment submitted on 2026-03-10, 22:17 IST
+1 point
+In regression modeling, the key difference between the dependent variable in linear regression and logistic
+regression is that
+Both require binary dependent variables
+Linear regression requires continuous dependent variable while logistic regression requires binary dependent
+variable
+Logistic regression requires continuous dependent variable
+Both require normally distributed dependent variables
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Linear regression requires continuous dependent variable while logistic regression requires binary dependent
+variable
+1 point
+Which measure is primarily used to assess model fit in logistic regression instead of the sum of squared errors
+used in linear regression?
+Adjusted R²
+Mean absolute error
+−2 Log Likelihood
+Mean squared error
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+−2 Log Likelihood
+1 point
+Which statistical test is used to evaluate the overall significance of the logistic regression model?
+t test
+F test
+G test
+Z test
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+G test
+
+-- 16 of 30 --
+
+1 point
+The coefficients in logistic regression are interpreted primarily using
+standardized beta coefficients
+correlation coefficients
+variance inflation factors
+odds ratios
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+odds ratios
+1 point
+In logistic regression, the odds ratio for an independent variable measures
+change in odds for one-unit increase in predictor
+change in probability for one-unit increase
+change in mean response
+goodness of fit of the model
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+change in odds for one-unit increase in predictor
+1 point
+If the odds of an event occurring are 3, the corresponding probability is
+0.5
+0.6
+0.75
+0.8
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+0.75
+1 point
+In logistic regression model evaluation, the difference between the −2 log likelihood of the base model and the
+proposed model follows approximately which distribution?
+chi-square distribution
+t distribution
+normal distribution
+F distribution
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+chi-square distribution
+
+-- 17 of 30 --
+
+1 point
+The Wald test statistic used in logistic regression for testing significance of coefficients is
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+1 point
+In logistic regression, the relationship between predictors and probability is modeled using
+linear probability function
+exponential function
+logistic (sigmoid) function
+quadratic function
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+logistic (sigmoid) function
+1 point
+If the estimated probability of an event is P =0.40, the corresponding odds are
+0.4
+0.67
+1.5
+2.5
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+0.67
+
+-- 18 of 30 --
+
+Week 9: Assignment 9
+The due date for submitting this assignment has passed.
+Due on 2026-03-25, 23:59 IST.
+Assignment submitted on 2026-03-25, 21:13 IST
+1 point
+In a binary classification confusion matrix, which component represents records where the model predicts
+class “1” but the actual class is “0”?
+False Positive
+True Positive
+False Negative
+True Negative
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+False Positive
+1 point
+Which of the following correctly defines classification accuracy?
+(TP + FP)/Total
+(TP + TN)/Total
+(FP + FN)/Total
+TP/(TP + FN)
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+(TP + TN)/Total
+1 point
+Which metric measures the proportion of actual positives correctly identified?
+Precision
+Recall (Sensitivity)
+Specificity
+Accuracy
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Recall (Sensitivity)
+1 point
+Reducing the cutoff value from 0.50 to 0.30 will generally:
+
+-- 19 of 30 --
+
+Increase false negatives
+Decrease sensitivity
+Increase specificity
+Increase predicted positives
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Increase predicted positives
+1 point
+In an ROC curve, the x-axis represents:
+Sensitivity
+Precision
+False Positive Rate
+Accuracy
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+False Positive Rate
+1 point
+Which value of AUC (Area Under Curve) represents a perfect classifier?
+0.0
+0.5
+0.75
+1.0
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+1.0
+1 point
+Which of the following metrics is most useful when false negatives are very costly (e.g., disease detection)?
+Accuracy
+Specificity
+Sensitivity
+Misclassification rate
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Sensitivity
+1 point
+
+-- 20 of 30 --
+
+The first-order regression model with one predictor variable is represented as (Considering the standard
+nomenclature):
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+1 point
+In a second-order regression model with one predictor variable, which additional term is included (x is
+independent variable)?
+x
+xy
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+1 point
+In regression analysis, an interaction term between two variables and is represented as:
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+
+-- 21 of 30 --
+
+Week 10: Assignment 10
+The due date for submitting this assignment has passed.
+Due on 2026-04-01, 23:59 IST.
+Assignment submitted on 2026-03-25, 21:16 IST
+1 point
+A researcher wants to test whether region (Categorical Variable)and investment type (Categorical variable)
+are related. Which test is most appropriate?
+Chi-square test of independence
+t-test
+ANOVA
+Z-test
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Chi-square test of independence
+1 point
+Degrees of freedom in a contingency table with 4 rows and 3 columns:
+6.0
+12.0
+5.0
+7.0
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+6.0
+1 point
+A Chi-square test shows significance, but several expected frequencies are below 5. What is the most
+appropriate action?
+Ignore the issue
+Combine categories
+Increase significance level
+Use regression
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Combine categories
+1 point
+In a contingency table, if row and column variables are independent, then:
+
+-- 22 of 30 --
+
+Observed = Expected
+Observed > Expected
+Observed < Expected
+Cannot be compared
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Observed = Expected
+1 point
+Which situation violates Chi-square assumptions?
+Categorical data
+Independent observations
+Expected frequency < 5
+Large sample size
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Expected frequency < 5
+1 point
+Cluster analysis may give misleading results when:
+Data is standardized
+Variables are correlated
+Variables are on different scales
+Sample size is large
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Variables are on different scales
+1 point
+Which method is most sensitive to outliers in clustering?
+Hierarchical clustering
+K-means clustering
+Chi-square test
+Regression
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+K-means clustering
+1 point
+
+-- 23 of 30 --
+
+A marketer uses clustering to segment customers but finds unstable clusters. The most likely issue is:
+Too many observations
+Poor variable selection
+High significance level
+Low degrees of freedom
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Poor variable selection
+1 point
+Which situation best suits cluster analysis?
+Predicting sales
+Grouping customers based on behavior
+Testing independence
+Estimating mean
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Grouping customers based on behavior
+1 point
+Standardization transforms data so that:
+Mean = 0 and deviation = 1
+Mean = 1
+Variance = 0
+Values increase
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Mean = 0 and deviation = 1
+
+-- 24 of 30 --
+
+Week 11: Assignment 11
+The due date for submitting this assignment has passed.
+Due on 2026-04-08, 23:59 IST.
+Assignment submitted on 2026-04-05, 20:32 IST
+1 point
+In cluster analysis, dissimilarity between two objects is:
+Always negative
+Always zero
+Non-negative and increases with difference
+Equal to correlation
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Non-negative and increases with difference
+1 point
+If all values of a variable are missing, what should be done?
+Replace with mean
+Ignore missing values
+Remove variable
+Normalize
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Remove variable
+1 point
+Categorical variable dissimilarity is based on:
+Ratio of mismatches
+Mean difference
+Variance
+Correlation
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Ratio of mismatches
+1 point
+If two objects match perfectly in a categorical variable, dissimilarity is:
+1.0
+
+-- 25 of 30 --
+
+0.0
+−1
+Undefined
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+0.0
+1 point
+Why are ordinal variables standardized to [0,1]?
+Increase variance
+Reduce sample size
+Improve correlation
+Different variable scales need normalization
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Different variable scales need normalization
+1 point
+If max = 3.08 and min = 1.34, normalization denominator is:
+1.74
+2.08
+3.08
+1.0
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+1.74
+1 point
+The objective function in K-means minimizes:
+Between-cluster distance
+Sum of squared distances within clusters
+Correlation
+Variance between clusters
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Sum of squared distances within clusters
+1 point
+Two objects are described by 4 categorical variables. They match in 3 variables and differ in 1 variable.
+What is the dissimilarity?
+
+-- 26 of 30 --
+
+0.25
+0.5
+0.75
+1.0
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+0.25
+1 point
+Given log-transformed values: Object 1 = 2.65, Object 2 = 1.34 Maximum = 3.08, Minimum = 1.34 Find the
+normalized dissimilarity between objects 1 and 2:
+0.5
+0.75
+1.0
+0.25
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+0.75
+1 point
+Consider two centroids: C1 = (1,1), C2 = (5,5) A point P = (2,3). Which cluster will P belong to (using
+Euclidean distance)?
+Cluster 1
+Cluster 2
+Both equally
+Cannot determine
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Cluster 1
+
+-- 27 of 30 --
+
+Week 12: Assignment 12
+The due date for submitting this assignment has passed.
+Due on 2026-04-15, 23:59 IST.
+Assignment submitted on 2026-04-08, 19:59 IST
+1 point
+In decision tree algorithm, attribute selection method is used to:
+Clean data
+Choose best splitting attribute
+Remove outliers
+Normalize features
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Choose best splitting attribute
+1 point
+CART follows which approach while building trees?
+Top-down greedy
+Bottom-up greedy
+Random search
+Backtracking
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Top-down greedy
+1 point
+The Gini index is mainly used for:
+Clustering
+Classification
+Regression only
+Sampling
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Classification
+1 point
+Information gain is biased towards:
+Attributes with many values
+
+-- 28 of 30 --
+
+Attributes with fewer values
+Continuous attributes only
+Binary attributes only
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Attributes with many values
+1 point
+Gain ratio is used to:
+Increase bias
+Normalize dataset
+Reduce dataset size
+Remove bias of information gain
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Remove bias of information gain
+1 point
+Which of the following ensures binary splits in decision trees?
+Information gain
+Gain ratio
+Gini index
+Entropy
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Gini index
+1 point
+In hierarchical clustering, HAC stands for:
+Hierarchical Analytical Clustering
+Hierarchical Agglomerative Clustering
+Hybrid Agglomerative Clustering
+High Accuracy Clustering
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Hierarchical Agglomerative Clustering
+1 point
+The Euclidean distance formula is used to:
+
+-- 29 of 30 --
+
+Measure similarity
+Normalize data
+Measure dissimilarity
+Reduce dimensions
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Measure dissimilarity
+1 point
+LabelEncoder in Python is used for:
+Scaling data
+Encoding categorical variables
+Feature selection
+Data splitting
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Encoding categorical variables
+1 point
+The function fit_transform() in encoding:
+Only fits model
+Only transforms data
+Fits and transforms data
+Deletes missing values
+Yes, the answer is correct.
+Score: 1
+Accepted Answers:
+Fits and transforms data
+
+-- 30 of 30 --
+

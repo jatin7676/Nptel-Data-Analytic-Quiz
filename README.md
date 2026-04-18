@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NPTEL Quiz Trainer
 
-## Getting Started
+This project is a Next.js quiz app built from your `data.pdf` question file.
 
-First, run the development server:
+It supports:
+- Week selection (1 to 12)
+- Ordered questions by week
+- Mixed (shuffled) question mode
+- Submit test anytime during attempt
+- End-of-quiz result with correct, incorrect, and unmarked counts
+- Post-submit history for correct, wrong, and unmarked questions with explanation/reason
+
+## Run App
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Question Data Source
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Questions are generated from `data.pdf` into:
+- `src/data/questions.json`
 
-## Learn More
+Scripts:
+- `scripts/extract-data-text.mjs`
+- `scripts/build-question-bank.mjs`
 
-To learn more about Next.js, take a look at the following resources:
+Rebuild question bank from `data.pdf`:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build:questions
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This command extracts text from `data.pdf` and rebuilds the JSON question bank with options, answer, theory, and explanation.
 
-## Deploy on Vercel
+## Build For Production
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm run start
+```
